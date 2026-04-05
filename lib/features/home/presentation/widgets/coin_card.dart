@@ -56,14 +56,20 @@ class CoinCard extends StatelessWidget {
           const SizedBox(height: 8),
           Row(
             children: [
-              Text(
-                pair,
-                style: const TextStyle(color: AppColors.textDark, fontSize: 11),
+              Flexible(
+                child: Text(
+                  pair,
+                  style: const TextStyle(color: AppColors.textDark, fontSize: 11),
+                  overflow: TextOverflow.ellipsis,
+                ),
               ),
               const SizedBox(width: 4),
-              Text(
-                change,
-                style: TextStyle(color: changeColor, fontSize: 11),
+              Flexible(
+                child: Text(
+                  change,
+                  style: TextStyle(color: changeColor, fontSize: 11),
+                  overflow: TextOverflow.ellipsis,
+                ),
               ),
             ],
           ),

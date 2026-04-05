@@ -33,6 +33,8 @@ class MarketCoinTile extends StatelessWidget {
               children: [
                 Text(
                   coin.name,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     color: AppColors.textPrimary,
                     fontSize: 15,
@@ -42,6 +44,8 @@ class MarketCoinTile extends StatelessWidget {
                 const SizedBox(height: 4),
                 Text(
                   coin.symbol.toUpperCase(),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     color: AppColors.textSecondary,
                     fontSize: 12,
@@ -62,6 +66,8 @@ class MarketCoinTile extends StatelessWidget {
               children: [
                 Text(
                   '\$${coin.currentPrice.toStringAsFixed(2)}',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     color: AppColors.textPrimary,
                     fontSize: 14,
@@ -71,6 +77,8 @@ class MarketCoinTile extends StatelessWidget {
                 const SizedBox(height: 4),
                 Text(
                   '${isPositive ? '+' : ''}${coin.priceChangePercentage24h.toStringAsFixed(2)}%',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                     color: changeColor,
                     fontSize: 12,
